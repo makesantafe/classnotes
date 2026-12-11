@@ -2,9 +2,9 @@
 
 Badge Class Slides [PDF](https://makesantafe.github.io/classnotes/2026_09_25electronics.pdf)
 
-Inputs/Outputs Class Slides [PDF](https://makesantafe.github.io/classnotes/2026_09_10inputsoutputsmotors.pdf)
+Inputs/Outputs Class Slides [PDF](https://makesantafe.github.io/classnotes/2026_12_11inputsoutputsmotors.pdf)
 
-Make Electronics [Wiki](https://wiki.makesantafe.org/en/resources/electronics) (same information as below)
+Make Electronics [Wiki](https://wiki.makesantafe.org/resources/electronics) (same information as below)
 
 # Electronics Classes Links and Resources
 ## Class Links
